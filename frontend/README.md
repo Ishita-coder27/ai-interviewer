@@ -4,7 +4,7 @@ This is the frontend for AI Interviewer, a modern mock interview platform built 
 
 Created by Nandini Mittal.
 
-Live demo: https://mockinterviewerai.netlify.app/
+Live: https://ai-interviewer-sigma-self.vercel.app
 
 ## Available Scripts
 

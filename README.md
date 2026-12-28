@@ -2,9 +2,20 @@
 
 AI Interviewer is an intelligent mock interview platform built for job seekers who want to practice real interview conversations, receive instant feedback, and improve their confidence before the real interview.
 
-Created by Nandini Mittal.
+Created by [Nandini Mittal](https://github.com/nandinimittal2704/ai-interviewer). This version, part of the Acadence apps, is by [Ishita Singh](https://github.com/Ishita-coder27).
 
-Live demo: https://mockinterviewerai.netlify.app/
+**Live: https://ai-interviewer-sigma-self.vercel.app**
+
+Voca AI is one of four apps that share one login. Sign up on [Acadence](https://acadence2-0.vercel.app) and the others open already signed in.
+
+| App | What it does | Live | Code |
+|---|---|---|---|
+| Acadence | Courses, study plans and flashcards made for you | [Open](https://acadence2-0.vercel.app) | [Code](https://github.com/Ishita-coder27/acadence2.0) |
+| Codevanta | 75 interview problems and live coding with a friend | [Open](https://codevanta-five.vercel.app) | [Code](https://github.com/Ishita-coder27/Codevanta) |
+| **Voca AI** | Practice interviews with scores and feedback | [Open](https://ai-interviewer-sigma-self.vercel.app) | this repo |
+| Resume Lab | Build a resume and check it against a job | [Open](https://resumeanalyzergit-vlkyxcbk6tkehnc5yf5bcd.streamlit.app) | [Code](https://github.com/Ishita-coder27/Resume_analyzer) |
+
+The servers are on a free plan, so the first visit can take a minute.
 
 ## Features
 
@@ -114,7 +125,7 @@ http://localhost:5000/api/health
 
 - Make sure MongoDB is available and reachable before starting the backend.
 - The AI feedback feature depends on a valid Gemini API key.
-- The live demo is available at https://mockinterviewerai.netlify.app/
+- The live version is at https://ai-interviewer-sigma-self.vercel.app
 
 ## Author
 
