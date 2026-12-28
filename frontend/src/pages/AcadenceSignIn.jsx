@@ -2,7 +2,6 @@ import { useEffect, useRef, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import axios from "axios";
 import API_URL from "../config.js";
-import { whenAwake } from "../suite/whenAwake.js";
 
 // Pages an Acadence study plan can point at
 const PAGES = ["/interview", "/practice"];
@@ -26,7 +25,8 @@ export default function AcadenceSignIn() {
       return;
     }
 
-    whenAwake(() => axios.post(`${API_URL}/api/auth/acadence`, { code }))
+    axios
+      .post(`${API_URL}/api/auth/acadence`, { code })
       .then(({ data }) => {
         localStorage.setItem("token", data.token);
         localStorage.setItem("user", JSON.stringify(data.user));
